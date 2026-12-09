@@ -130,7 +130,7 @@
     <priority>0.85</priority>
   </url>
 
-  <!-- Dynamic Article & Promo Posts (67 articles) -->
+  <!-- Dynamic Article & Promo Posts (69 articles) -->
   <url>
     <loc>https://fpttelecomvn.click/pages/posts/3-phim-co-trang-khong-the-bo-lo-hua-khai-tren-fpt-play.html</loc>
     <lastmod>2026-12-09</lastmod>
@@ -139,6 +139,12 @@
   </url>
   <url>
     <loc>https://fpttelecomvn.click/pages/posts/3-vai-chinh-an-tuong-cua-lu-duc-hieu-tren-fpt-play.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fpttelecomvn.click/pages/posts/4-phim-noi-bat-de-danh-xem-vao-nhung-ngay-cuoi-nam.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -463,6 +469,12 @@
   </url>
   <url>
     <loc>https://fpttelecomvn.click/pages/posts/nhung-loi-nhac-giu-tinh-xom-gieng-trong-khu-pho.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fpttelecomvn.click/pages/posts/phim-luat-tiep-tuc-phu-song-fpt-play-4-cai-ten-giu-nhiet-trong-nam-2026.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
